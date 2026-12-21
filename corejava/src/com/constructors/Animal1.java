@@ -4,7 +4,7 @@ public class Animal1 {
 
 	String breed;
 	int age;
-	
+
 	public static void main(String[] args) {
 
 		System.out.println(" Parent method Started");
@@ -32,7 +32,7 @@ class Rakesh extends Animal1{
 		 System.out.println("----------- Child------------");
 		 System.out.println("Dog Breed : " + super.breed);
 		 System.out.println("Dog Age : " + super.age);
-		
+
 	}
-	
+
 }

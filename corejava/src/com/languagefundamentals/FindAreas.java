@@ -4,10 +4,10 @@ package com.languagefundamentals;
 import java.util.Scanner;
 
 //WAP to print the AReas of below.
-//Area of Triangle : 0.5 * base * height 
-//Area of Rectangle : Length * breadth 
-//Area of Square : Side & Side 
-//Area of Of Circle : PI * r * r 
+//Area of Triangle : 0.5 * base * height
+//Area of Rectangle : Length * breadth
+//Area of Square : Side & Side
+//Area of Of Circle : PI * r * r
 public class FindAreas {
 
 	void main() {

@@ -1,6 +1,6 @@
 package com.operators;
 
-///Write a Java program to calculate the total and average marks of a student 
+///Write a Java program to calculate the total and average marks of a student
 ///in three subjects using arithmetic operators.
 public class StudentMarks {
 

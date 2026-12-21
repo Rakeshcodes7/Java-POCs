@@ -16,7 +16,7 @@ public class MethodsPractice {
 		String address = obj.address();
 		String Qualification = obj. Qualification();
 //		double addTwoNumbers = obj.addTwoNumbers();
-		
+
 
 		String Student_Info = name  +  age + clgName + address + Qualification;
 
@@ -57,13 +57,13 @@ public class MethodsPractice {
 	return Qualification;
 	}
 
-		
+
 	}
-	
-	
-	
-	
-	
-	
-	
-	
+
+
+
+
+
+
+
+

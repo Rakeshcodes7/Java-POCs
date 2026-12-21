@@ -25,12 +25,12 @@ public class Mobile {
 		System.out.println("Mobile RAM : "+ obj.ram);
 	}
 }
-		
-		
+
+
 //		Mobile obj1 = new Mobile("Apple", 80000.00, 8);
 //		Mobile obj2 = new Mobile("Oneplus", 45000.00, 6);
-		
+
 //		System.out.println(obj.brand+" "+ obj.price+" "+ obj.ram);
 //		System.out.println(obj1.brand+" "+obj1.price + " " + obj1.ram);
 //		System.out.println(obj2.brand+" "+obj2.price + " " + obj2.ram);
-		
+

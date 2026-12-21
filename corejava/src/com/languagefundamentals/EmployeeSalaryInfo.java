@@ -21,7 +21,7 @@ public class EmployeeSalaryInfo {
 		System.out.println("Employee Total Salary is : " + total_salary);
 
 		System.out.println("main method ended !!");
-		
+
 		return;
 	}
 

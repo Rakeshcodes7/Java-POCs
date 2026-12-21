@@ -21,7 +21,7 @@ public class Employee1 {
 	Employee1(int empId, String empName, double salary) {
 		this(empId, empName, salary, "Development");
 	}
-	
+
 	Employee1(int empId, String empName, double salary, String department) {
 		this.empId = empId;
 		this.empName = empName;

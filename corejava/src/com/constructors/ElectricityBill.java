@@ -79,7 +79,7 @@ public class ElectricityBill {
         System.out.println("Customer ID : " + customerId);
 
         System.out.println("Customer Name : " + customerName);
-        
+
         System.out.println("Units Consumed : " + unitsConsumed);
 
         System.out.println("Electricity Bill : Rs." + calculateBill());

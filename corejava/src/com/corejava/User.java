@@ -8,7 +8,7 @@ public class User {
 	User u = new User();
 	System.out.println(u.b/u.a);
 	System.out.println(u.a%u.b);
-	
+
 	}
 
 }

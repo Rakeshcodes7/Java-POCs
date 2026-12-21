@@ -13,14 +13,14 @@ public class GST {
 		double discountAmount = (MobilePrice * Discount) / 100;
 		double finalPrice = MobilePrice + gstAmount- discountAmount;
 		double CurrentBalance = BankBalance -finalPrice ;
-		
+
 		System.out.println("Innitial Bank Balance :" + BankBalance);
 		System.out.println("Mobile Price :"+ MobilePrice );
 		System.out.println("GST Amount :" + gstAmount);
 		System.out.println("Discount :"+ discountAmount);
 		System.out.println("Final Price :"+ finalPrice);
 		System.out.println("Current Bank Balance :"+ CurrentBalance);
-		
+
 	}
 
 }

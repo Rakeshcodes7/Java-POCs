@@ -11,15 +11,15 @@ public class TestAssignmentOp1 {
 //		a = a + 4.5;//Type mismatch: cannot convert from double to int
 		a += 4.5; // Double to int : Narrowing
 		System.out.println(a);
-		
+
 //		a = a + 2.5;
 		a += 2.5;
 		System.out.println(a);
-		
+
 //		a = a - 2.5;
 		a -= 2.5;
 		System.out.println(a);
-		
+
 //		a = a*2.5;
 		a *= 2.5;
 		System.out.println(a);

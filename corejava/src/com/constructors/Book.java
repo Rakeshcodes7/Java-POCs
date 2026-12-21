@@ -21,12 +21,12 @@ public class Book {
 		Book b1 = new Book("Java", "Herbert Schildt", 850.00);
 		Book b2 = new Book("Wings of Fire", "A. P. J. Abdul Kalam", 250.00);
 		Book b3 = new Book("Rich Dad Poor Dad", "Robert Kiyosaki", 399.00);
-		
+
 		b1.displayBookInfo();
 		b2.displayBookInfo();
 		b3.displayBookInfo();
 		System.out.println("Main method Ended");
-	
+
 	}
 
 	void displayBookInfo() {
@@ -34,7 +34,7 @@ public class Book {
 		System.out.println("Book Author : " + author);
 		System.out.println("Book Price : " + price);
 		System.out.println("*********************");
-		
+
 
 	}
 }

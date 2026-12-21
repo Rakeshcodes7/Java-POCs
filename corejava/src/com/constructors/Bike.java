@@ -19,7 +19,7 @@ public class Bike {
 	public static void main(String[] args) {
 		Bike obj = new Bike();
 		System.out.println("Main method started");
-		
+
 		System.out.println("Bike Brand :"+ obj.brand);
 		System.out.println("Bike Model :"+ obj.model);
 		System.out.println("Bike Colour :"+ obj.colour);
@@ -27,7 +27,7 @@ public class Bike {
 		System.out.println("Bike Year :"+ obj.year);
 		System.out.println("**************************");
 		System.out.println("Main method Ended");
-		
+
 	}
 
 }

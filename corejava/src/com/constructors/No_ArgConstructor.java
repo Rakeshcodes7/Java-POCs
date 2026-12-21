@@ -4,11 +4,11 @@ package com.constructors;
 public class No_ArgConstructor {
      int id;
      String name;
-     
+
      No_ArgConstructor(){
     	 id = 100;
     	 name= "Rakesh";
-    	 
+
      }
 	public static void main(String[] args) {
 //  Object Creation

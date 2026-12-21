@@ -7,7 +7,7 @@ public class EmpSalDemo {
 
 	void main(String[] args) {
 		 System.out.println(" main method called");
-		 
+
 		 double basic = getBasicSalary();
 		 double hra = hra();
 		 double getLTA = getLTA();
@@ -15,8 +15,8 @@ public class EmpSalDemo {
 		 double mealCoupons = mealCoupons();
 		 double specialAllowances = specialAllowances();
 		 double getGratuity = getGratuity();
-		 
-		 double Total_salary = basic + hra + getLTA + getPF + 
+
+		 double Total_salary = basic + hra + getLTA + getPF +
 				 mealCoupons+ specialAllowances + getGratuity;
 		 System.out.println("Total salary :" + Total_salary);
 		 System.out.println("main method Ended");
@@ -34,11 +34,11 @@ public class EmpSalDemo {
 	  hra = sc.nextDouble();
 	  return hra;
   }
- 
+
   double getLTA () {
 	  System.out.println(" Enter your LTA :");
 	  return sc.nextDouble();
-	  
+
   }
   double getPF() {
 	System.out.println(" Enter your PF :");
@@ -52,12 +52,12 @@ public class EmpSalDemo {
     	System.out.println(" Enter your Special Allowenaces Amount :");
     	return sc.nextDouble();
     }
-    
+
     double getGratuity () {
     	System.out.println(" Enter your getGratuity Amount :");
    return sc. nextDouble();
     }
-    
+
 }
 
 

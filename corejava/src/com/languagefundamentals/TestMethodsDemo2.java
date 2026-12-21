@@ -1,12 +1,12 @@
 package com.languagefundamentals;
 
-//ii) No return type + With Parameters --> Arithmetic Operators 
+//ii) No return type + With Parameters --> Arithmetic Operators
 public class TestMethodsDemo2 {
 
 	public static void main(String[] args) {
 		System.out.println("main method started ");
 
-//		call by values 
+//		call by values
 		addition(10, 20, 30);
 		subtraction(100, 50);
 		multiplication(5.5F, 7.8F);
@@ -40,7 +40,7 @@ public class TestMethodsDemo2 {
 	// Whenever the method is with parameters, the method must called by arguments.
 	static void addition(int a, int b, int c) {
 		System.out.println("addition method called ");
-//		BODMAS 
+//		BODMAS
 		System.out.println("Addition of three numbers : " + (a + b + c));// 102030
 	}
 

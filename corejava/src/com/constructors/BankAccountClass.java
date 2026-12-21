@@ -5,7 +5,7 @@ public class BankAccountClass {
 	String accountHolder;
 	double balance;
 
-//	Parameterized Constructor 
+//	Parameterized Constructor
 	BankAccountClass(int accountNumber, String accountHolder, double balance) {
 		this.accountNumber = accountNumber;
 		this.accountHolder = accountHolder;
@@ -26,7 +26,7 @@ public class BankAccountClass {
 		BankAccountClass b1 = new BankAccountClass(100001, "Rakesh", 500000.00);
 
 		BankAccountClass b2 = new BankAccountClass(b1);
-		
+
         b2.accountNumber = 100002;
 		b2.balance = 7500000.00;
 
