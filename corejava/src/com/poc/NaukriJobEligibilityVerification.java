@@ -1,4 +1,4 @@
-package com.naukrijobportal;
+package com.poc;
 
 import java.util.Scanner;
 
